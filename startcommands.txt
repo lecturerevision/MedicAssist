@@ -1,0 +1,25 @@
+for frontend:
+
+cd frontend; npm install; npm run dev
+
+
+for backend:
+
+cd backend; npm install; npm start
+
+if dependencies are installed run this :
+
+cd backend; node server.js
+
+for ai-service:
+
+cd ai-service; ..\.venv\Scripts\activate; pip install -r requirements.txt; python app.py
+
+
+for dependencies:
+
+cd backend; node server.js
+
+cd backend; node server.js
+
+cd ai-service; ..\.venv\Scripts\python.exe app.py
