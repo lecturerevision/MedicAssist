@@ -30,12 +30,6 @@ services:
     staticPublishPath: dist
     envVars:
       - key: VITE_API_URL
-        fromService:
-          type: web
-          name: backend
-          property: url
+        sync: false
       - key: VITE_AI_URL
-        fromService:
-          type: web
-          name: ai-service
-          property: url
+        sync: false
